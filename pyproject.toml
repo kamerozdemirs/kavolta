@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kavolta"
+version = "0.2.0.dev0"
+description = "Open-source electrical engineering calculations and Bode plots"
+readme = "README.md"
+maintainers = [{name = "kamerozdemirs"}]
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+keywords = ["electronics", "circuits", "engineering", "filters", "phasors"]
+dependencies = []
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.6"]
+
+[project.scripts]
+kavolta = "kavolta.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["kavolta*"]
