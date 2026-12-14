@@ -1,5 +1,7 @@
 # Kavolta
 
+[![Tests](https://github.com/kamerozdemirs/kavolta/actions/workflows/tests.yml/badge.svg)](https://github.com/kamerozdemirs/kavolta/actions/workflows/tests.yml)
+
 A small Python toolkit for electrical and electronics engineering calculations. The project is motivated by the repeated calculations in my engineering courses and circuit laboratory experiments.
 
 [ Türkçe ](README.tr.md) | [Detailed documentation](docs/reference.md)
